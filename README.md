@@ -1,90 +1,104 @@
-<h1 align="center">
-  <a href="https://github.com/Favince">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8A7CF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Favince+%F0%9F%91%8B;Vibe+Engineer+%E2%9C%A8;Developer+%26+3D+Modeler;I+code+the+feeling%2C+then+model+it." alt="Typing SVG" />
-  </a>
-</h1>
+<a href="https://github.com/Favince">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Favince&fontSize=70&fontAlignY=38&fontColor=ffffff&desc=Vibe%20Engineer%20%E2%80%A2%20Developer%20%E2%80%A2%203D%20Modeler&descSize=18&descAlignY=60&animation=fadeIn" />
+</a>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Favince&style=flat-square&color=8a7cf7" alt="Profile views" />
-  <a href="mailto:fairulvincentiyana@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" /></a>
-  <a href="https://x.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-X-000000?style=flat-square&logo=x&logoColor=white" /></a>
-  <a href="https://youtube.com/@YOUR-HANDLE"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white" /></a>
-  <a href="https://artstation.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-ArtStation-13AFF0?style=flat-square&logo=artstation&logoColor=white" /></a>
-  <a href="https://sketchfab.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-Sketchfab-1CAAD9?style=flat-square&logo=sketchfab&logoColor=white" /></a>
+  <a href="https://github.com/Favince"><img src="https://readme-typing-svg.demolab.com/?lines=I+code+the+feeling.;Then+I+model+it.;Then+I+ship+it.&font=Fira%20Code&center=true&width=440&height=45&color=8a7cf7&vCenter=true&size=22&pause=1200" /></a>
 </p>
 
----
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Favince&style=for-the-badge&color=8a7cf7&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/github/followers/Favince?style=for-the-badge&color=8a7cf7&labelColor=1a1b27&logo=github" />
+  <img src="https://img.shields.io/badge/focus-shipping%20Lyricom-F5792A?style=for-the-badge&labelColor=1a1b27" />
+</p>
 
-### About me
+<p align="center">
+  <a href="mailto:fairulvincentiyana@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://instagram.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://x.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
+  <a href="https://youtube.com/@YOUR-HANDLE"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+  <a href="https://artstation.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white" /></a>
+  <a href="https://sketchfab.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-Sketchfab-1CAAD9?style=for-the-badge&logo=sketchfab&logoColor=white" /></a>
+</p>
 
-I'm a **vibe engineer** — part developer, part 3D modeler. I chase the *feel* of a thing first, then build the code and the visuals to match. Most of what I make sits somewhere between software and visual art.
+<br />
 
-- 🧠 Currently working on **Lyricom** — a lyric-video app I'm taking public
-- 🎨 Modeling in **Blender**, shipping web apps in **TS/React**, scripting in **Python**
-- 🌱 Learning more about real-time 3D, motion design, and shader work
-- 📫 Reach me at **fairulvincentiyana@gmail.com**
+## `whoami`
 
----
+```ts
+const favince = {
+  role      : "Vibe Engineer",
+  stack     : ["TypeScript", "React", "Python", "Blender"],
+  building  : "Lyricom — a lyric-video app, going public soon",
+  learning  : ["real-time 3D", "motion design", "shader work"],
+  philosophy: "feel first, then code, then model",
+  contact   : "fairulvincentiyana@gmail.com",
+};
+```
 
-### Tech & tools
+<br />
+
+## `./stack --tools`
 
 <p>
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Blender-F5792A?style=flat-square&logo=blender&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Substance-000000?style=flat-square&logo=adobe&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,python,blender,git,github,vscode,figma&perline=11" />
 </p>
 
----
+<br />
 
-### Featured projects
+## `./projects --featured`
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🎵 Lyricom</h4>
-      <p>A lyric-video app focused on typography-forward visuals. Code-first, then style passes.</p>
-      <sub><em>TypeScript · React · Web Animations</em></sub>
+      <h3>🎵 Lyricom</h3>
+      <p>Lyric-video app, typography-forward. Code-first vibe pass, then style pass. Going public soon.</p>
+      <p><sub><code>TypeScript</code> <code>React</code> <code>Web Animations</code></sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4>🧊 3D work</h4>
-      <p>Modeling and look-dev done in Blender. See the gallery on ArtStation / Sketchfab.</p>
-      <sub><em>Blender · Substance · Shading</em></sub>
+      <h3>🧊 3D &nbsp;/&nbsp; Look-dev</h3>
+      <p>Modeling, shading, and look-dev done in Blender. Gallery lives on ArtStation & Sketchfab.</p>
+      <p><sub><code>Blender</code> <code>Substance</code> <code>Shading</code></sub></p>
     </td>
   </tr>
 </table>
 
-<!-- When you have real repos, swap in: -->
-<!--
-<a href="https://github.com/Favince/REPO-NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Favince&repo=REPO-NAME&theme=tokyonight" />
+<!-- When Lyricom is public, drop its pin here:
+<a href="https://github.com/Favince/lyricom">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Favince&repo=lyricom&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 </a>
 -->
 
----
+<br />
 
-### GitHub stats
+## `./stats --github`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Favince&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Favince&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Favince&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8a7cf7&icon_color=8a7cf7&text_color=c0caf5&count_private=true&include_all_commits=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Favince&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8a7cf7&text_color=c0caf5&langs_count=8" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Favince&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=Favince&theme=tokyonight&hide_border=true&background=0d1117&stroke=8a7cf7&ring=8a7cf7&fire=F5792A&currStreakLabel=8a7cf7" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Favince&theme=tokyonight&no-frame=true&column=7&margin-w=10" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Favince&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" />
 </p>
 
----
+<details>
+  <summary><b>📈 Contribution graph</b></summary>
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Favince&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=c0caf5&line=8a7cf7&point=f5792a&area=true&area_color=8a7cf7" />
+</details>
+
+<br />
+
+## `./now --playing`
+
+> *"The feeling comes first. Everything else is just a build step."*
+
+<br />
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" />
