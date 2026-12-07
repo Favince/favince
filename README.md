@@ -1,3 +1,8 @@
+<!--
+  Favince / README.md  —  v2
+  Swap YOUR-HANDLE in socials, then commit.
+-->
+
 <a href="https://github.com/Favince">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Favince&fontSize=70&fontAlignY=38&fontColor=ffffff&desc=Vibe%20Engineer%20%E2%80%A2%20Developer%20%E2%80%A2%203D%20Modeler&descSize=18&descAlignY=60&animation=fadeIn" />
 </a>
@@ -14,11 +19,8 @@
 
 <p align="center">
   <a href="mailto:fairulvincentiyana@gmail.com"><img src="https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://instagram.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://x.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-X-000000?style=for-the-badge&logo=x&logoColor=white" /></a>
-  <a href="https://youtube.com/@YOUR-HANDLE"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
-  <a href="https://artstation.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-ArtStation-13AFF0?style=for-the-badge&logo=artstation&logoColor=white" /></a>
-  <a href="https://sketchfab.com/YOUR-HANDLE"><img src="https://img.shields.io/badge/-Sketchfab-1CAAD9?style=for-the-badge&logo=sketchfab&logoColor=white" /></a>
+  <a href="https://instagram.com/@tsuyumizora"><img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://youtube.com/@favince"><img src="https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
 </p>
 
 <br />
@@ -103,3 +105,10 @@ const favince = {
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=120&section=footer" />
 </p>
+
+<!--
+  Troubleshooting if cards don't render:
+  - github-readme-stats.vercel.app is sometimes rate-limited. Reload with Ctrl+F5 after ~1 min.
+  - If a card stays broken, GitHub has cached the broken image. Edit the URL (add &v=2) to bust it.
+  - Snake animation requires a workflow. Ask if you want it added.
+-->
